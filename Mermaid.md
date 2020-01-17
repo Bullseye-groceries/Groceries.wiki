@@ -1,4 +1,5 @@
 `
+
  classDiagram
       Payment "*" *-- "1" Product : payments
       User "1" -- "*" Receipt
